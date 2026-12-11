@@ -86,7 +86,14 @@ def nettoyer_orphelines(orphelines):
         garde = {k: v for k, v in d.items() if k not in mortes}
         if len(garde) != len(d):
             total += len(d) - len(garde)
-            json.dump(garde, open(chemin, "w"), ensure_ascii=False, indent=0)
+            # chaque fichier garde sa mise en forme : corrections.json est
+            # indente d'une espace, les autres non, sinon le diff touche tout
+            indent = 1 if nom == "corrections.json" else 0
+            texte = json.dumps(garde, ensure_ascii=False, indent=indent)
+            brut = open(chemin).read()
+            if brut.endswith("\n"):
+                texte += "\n"
+            open(chemin, "w").write(texte)
     return total
 
 
