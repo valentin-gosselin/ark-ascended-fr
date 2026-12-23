@@ -1,0 +1,650 @@
+{
+ "Content\t4066734400": {
+  "en": "A hatchet with a candy-cane striped head.",
+  "proposition_evolved": null
+ },
+ "Content\t3093794686": {
+  "en": "A long-barreled rifle baked from gingerbread and finished with icing and candy trim.",
+  "proposition_evolved": null
+ },
+ "Content\t210635546": {
+  "en": "A pick with a candy-cane striped head.",
+  "proposition_evolved": null
+ },
+ "Content\t1480258442": {
+  "en": "A pump-action shotgun baked from gingerbread, with a chocolate barrel and candy trim.",
+  "proposition_evolved": null
+ },
+ "Content\t2192300251": {
+  "en": "A rare Gold Catalyst used in Alchemy. Can be ground in an Industrial Grinder to yield 10 Gold Ore.",
+  "proposition_evolved": null
+ },
+ "Content\t2149570271": {
+  "en": "A round shield made like a big peppermint swirl, with a chocolate rim.",
+  "proposition_evolved": null
+ },
+ "Content\t458845755": {
+  "en": "A sword baked from gingerbread, with a frosted blade and a candy-studded hilt.",
+  "proposition_evolved": null
+ },
+ "Content\t3371846474": {
+  "en": "ARK: Dragontopia OST",
+  "proposition_evolved": null
+ },
+ "Content\t968809167": {
+  "en": "An Offering earns the trust of a wild Elemental Dragon. Complete its trials to raise its tier: each tier can tame higher-level dragons.",
+  "proposition_evolved": null
+ },
+ "Content\t1383145558": {
+  "en": "An alchemical recipe for Potion of Acid. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3799055440": {
+  "en": "An alchemical recipe for Potion of Artisan’s Fortune. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1705847721": {
+  "en": "An alchemical recipe for Potion of Berserker. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t4274404296": {
+  "en": "An alchemical recipe for Potion of Chromatic Change. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3807428309": {
+  "en": "An alchemical recipe for Potion of Cinder Trail. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3274583614": {
+  "en": "An alchemical recipe for Potion of Cleansing. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2441006463": {
+  "en": "An alchemical recipe for Potion of Crafting Transmutation. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3222595182": {
+  "en": "An alchemical recipe for Potion of Duplication. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t874899945": {
+  "en": "An alchemical recipe for Potion of Electricity. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t181795906": {
+  "en": "An alchemical recipe for Potion of Exhaustion. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2299684936": {
+  "en": "An alchemical recipe for Potion of Featherfall. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2542495613": {
+  "en": "An alchemical recipe for Potion of Flame. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t421746844": {
+  "en": "An alchemical recipe for Potion of Flight. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1334191400": {
+  "en": "An alchemical recipe for Potion of Freshening. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3956926417": {
+  "en": "An alchemical recipe for Potion of Frost. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t4075042249": {
+  "en": "An alchemical recipe for Potion of Gravity. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1233434155": {
+  "en": "An alchemical recipe for Potion of Health Transmutation. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t853859619": {
+  "en": "An alchemical recipe for Potion of Hunger. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2299030553": {
+  "en": "An alchemical recipe for Potion of Invisibility. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3310302273": {
+  "en": "An alchemical recipe for Potion of Nurturing. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2089896714": {
+  "en": "An alchemical recipe for Potion of Obscuring Mist. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3389023158": {
+  "en": "An alchemical recipe for Potion of Polymorph. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t161027137": {
+  "en": "An alchemical recipe for Potion of Rejuvenation. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2423682569": {
+  "en": "An alchemical recipe for Potion of Rupture. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t4180180367": {
+  "en": "An alchemical recipe for Potion of Second Wind. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t365995834": {
+  "en": "An alchemical recipe for Potion of Slumber. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2262773457": {
+  "en": "An alchemical recipe for Potion of Speed. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1997908484": {
+  "en": "An alchemical recipe for Potion of Spoiling. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1834664938": {
+  "en": "An alchemical recipe for Potion of Springstep. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3403971685": {
+  "en": "An alchemical recipe for Potion of Stone Skin. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1359312707": {
+  "en": "An alchemical recipe for Potion of Strength Transmutation. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t3830488114": {
+  "en": "An alchemical recipe for Potion of Venom. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1446424310": {
+  "en": "An alchemical recipe for Potion of Vitality. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t907913672": {
+  "en": "An alchemical recipe for Potion of Waterbreathing. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1935595947": {
+  "en": "An alchemical recipe for Potion of Weight Transmutation. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t2704830857": {
+  "en": "An alchemical recipe for Potion of Weightless. Place in a Potion Station’s inventory to unlock brewing.",
+  "proposition_evolved": null
+ },
+ "Content\t1243592881": {
+  "en": "An ancient beacon. Restore it to travel across the skies.",
+  "proposition_evolved": null
+ },
+ "Content\t1932807820": {
+  "en": "Bends gravity into a pulling field, drawing eligible targets towards its center at up to {PullSpeed} meters per second for {Duration} seconds. The field has a radius of {Radius} meters.",
+  "proposition_evolved": null
+ },
+ "Content\t4048730421": {
+  "en": "Boss Flag",
+  "proposition_evolved": null
+ },
+ "Content\t3109444462": {
+  "en": "Chibi-Burrowbuck",
+  "proposition_evolved": null
+ },
+ "Content\t2981490957": {
+  "en": "Chibi-Cat",
+  "proposition_evolved": null
+ },
+ "Content\t3007847206": {
+  "en": "Chibi-Holiday Cat",
+  "proposition_evolved": null
+ },
+ "Content\t2472723265": {
+  "en": "Chibi-Ossidon",
+  "proposition_evolved": null
+ },
+ "Content\t377746200": {
+  "en": "Chibi-Umbra",
+  "proposition_evolved": null
+ },
+ "Content\t3240115515": {
+  "en": "Chibi-Yi Ling",
+  "proposition_evolved": null
+ },
+ "Content\t208406086": {
+  "en": "Chills affected targets with biting cold, reducing movement speed by {MoveSpeedPercent}% and attack speed by {AttackSpeedPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3903749390": {
+  "en": "Coats affected targets in corrosive acid, reducing armor effectiveness by {ArmorPercent}% and deals {DamagePerSecond} damage per second for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2543604621": {
+  "en": "Consume this to permanently unlock the \"Cookie\" emote. ",
+  "proposition_evolved": null
+ },
+ "Content\t2746189723": {
+  "en": "Cookie",
+  "proposition_evolved": null
+ },
+ "Content\t220963956": {
+  "en": "Cookie Emote",
+  "proposition_evolved": null
+ },
+ "Content\t838965898": {
+  "en": "Drathorak Flag",
+  "proposition_evolved": null
+ },
+ "Content\t4001997562": {
+  "en": "Drathorak Trophy",
+  "proposition_evolved": null
+ },
+ "Content\t4024513172": {
+  "en": "Draws affected targets towards sleep, applying {TorporPerSecond} Torpor per second for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t1604462805": {
+  "en": "Echoes your craftmanship, producing {ExtraCraftedItems} additional identical item from your next eligible craft. Expires after {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t1585776278": {
+  "en": "Elemental Dragon",
+  "proposition_evolved": null
+ },
+ "Content\t4085227537": {
+  "en": "Elemental Dragon Saddle",
+  "proposition_evolved": null
+ },
+ "Content\t1523498120": {
+  "en": "Elemental Egg",
+  "proposition_evolved": null
+ },
+ "Content\t2047106454": {
+  "en": "Engulfs affected targets in alchemical fire, dealing {DamagePerSecond} fire damage per second for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3379068389": {
+  "en": "Equip an Elemental Dragon with this saddle to ride it.",
+  "proposition_evolved": null
+ },
+ "Content\t2276041057": {
+  "en": "Fills the body with healing warmth, restoring {HealthPercentPerSecond}% of maximum Health per second for {Duration} seconds, up to {HealthPerSecondCap} Health per second.",
+  "proposition_evolved": null
+ },
+ "Content\t1623885378": {
+  "en": "Fills the body with renewed energy, increasing maximum Stamina by {MaxStaminaPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3675028432": {
+  "en": "Fills your legs with springing energy, multiplying jump height by {JumpHeightMultiplier} and increases movement speed by {MoveSpeedPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2212012864": {
+  "en": "Forgets every Elemental Dragon skill you learned and gives back their skill points. Other skill trees are not affected.",
+  "proposition_evolved": null
+ },
+ "Content\t972705563": {
+  "en": "Fuels a reckless fury, increasing melee damage by {MeleeDamagePercent}% and attack speed by {AttackSpeedPercent}% for {Duration} seconds. Damage taken increases by {DamageTakenPercent}%.",
+  "proposition_evolved": null
+ },
+ "Content\t485306873": {
+  "en": "Gingerbread  Chem Bench",
+  "proposition_evolved": null
+ },
+ "Content\t162670215": {
+  "en": "Gingerbread  Forge",
+  "proposition_evolved": null
+ },
+ "Content\t1944696972": {
+  "en": "Gingerbread Chem Bench",
+  "proposition_evolved": null
+ },
+ "Content\t3139699662": {
+  "en": "Gingerbread Cookie Wall Lights",
+  "proposition_evolved": null
+ },
+ "Content\t334165918": {
+  "en": "Gingerbread Fabricator",
+  "proposition_evolved": null
+ },
+ "Content\t1320312866": {
+  "en": "Gingerbread Feeding Trough",
+  "proposition_evolved": null
+ },
+ "Content\t3348584530": {
+  "en": "Gingerbread Fireplace",
+  "proposition_evolved": null
+ },
+ "Content\t1324089233": {
+  "en": "Gingerbread Forge",
+  "proposition_evolved": null
+ },
+ "Content\t1709588887": {
+  "en": "Gingerbread Fridge",
+  "proposition_evolved": null
+ },
+ "Content\t2567545406": {
+  "en": "Gingerbread Grill",
+  "proposition_evolved": null
+ },
+ "Content\t302873664": {
+  "en": "Gingerbread Longneck Rifle",
+  "proposition_evolved": null
+ },
+ "Content\t1640236699": {
+  "en": "Gingerbread Refrigerator",
+  "proposition_evolved": null
+ },
+ "Content\t957135778": {
+  "en": "Gingerbread Replicator",
+  "proposition_evolved": null
+ },
+ "Content\t3897648430": {
+  "en": "Gingerbread Shotgun",
+  "proposition_evolved": null
+ },
+ "Content\t2701134241": {
+  "en": "Gingerbread Smithy",
+  "proposition_evolved": null
+ },
+ "Content\t247697730": {
+  "en": "Gingerbread Sword",
+  "proposition_evolved": null
+ },
+ "Content\t4126204431": {
+  "en": "Gingerbread Trough",
+  "proposition_evolved": null
+ },
+ "Content\t2565155272": {
+  "en": "Give your Chem Bench a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t3496049033": {
+  "en": "Give your Fabricator a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t2221633848": {
+  "en": "Give your Feeding Trough a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t3111056683": {
+  "en": "Give your Fireplace a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t3547093222": {
+  "en": "Give your Forge a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t1944946832": {
+  "en": "Give your Grill a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t95426750": {
+  "en": "Give your Refrigerator a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t139108435": {
+  "en": "Give your Smithy a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t1405726925": {
+  "en": "Give your Tek Replicator a candy-and-gingerbread makeover—sweeten every room!",
+  "proposition_evolved": null
+ },
+ "Content\t740438309": {
+  "en": "Gives the body the toughness of stone, reducing damage taken by {DamageTakenPercent}% but slowing movement by {MoveSpeedPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t4087979206": {
+  "en": "Guides the artisan's hand, multiplying the Crafting Skill bonus on your next eligible blueprint craft by {CraftingBonusMultiplier}. Expires after {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3943063904": {
+  "en": "Hastens decay, advancing remaining spoil timers by {SpoilAdvancePercent}% on up to {AffectedStacks} eligible carried stacks.",
+  "proposition_evolved": null
+ },
+ "Content\t84405371": {
+  "en": "Hesperonis Light",
+  "proposition_evolved": null
+ },
+ "Content\t3219942449": {
+  "en": "Hides you from sight after {FadeTime} seconds, granting you invisibility for {Duration} seconds. Attacking or dealing offensive damage breaks the effect.",
+  "proposition_evolved": null
+ },
+ "Content\t137445822": {
+  "en": "Lifts you into the skies, granting controlled flight at {FlightSpeed} meters per second for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2349252852": {
+  "en": "Lightens your load, reducing carried item weight by {WeightPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t4133659889": {
+  "en": "Makes your descent as gentle as a falling feather, limiting falling speed to {MaxFallSpeed} meters per second and preventing fall damage for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3046144794": {
+  "en": "Nourishes growing creatures, reducing baby Food consumption by {BabyFoodConsumptionPercent}% and allowing trough feeding at any age for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t1042504370": {
+  "en": "Opens bleeding wounds, dealing {BleedPercentPerSecond}% of maximum Health as damage per second for {Duration} seconds, multiplied by {MovingDamageMultiplier}% while moving, up to a maximum of {BleedCapPerSecond} damage per second.",
+  "proposition_evolved": null
+ },
+ "Content\t835249147": {
+  "en": "Outside",
+  "proposition_evolved": null
+ },
+ "Content\t3772341258": {
+  "en": "Peppermint Hatchet",
+  "proposition_evolved": null
+ },
+ "Content\t2430503147": {
+  "en": "Peppermint Pick",
+  "proposition_evolved": null
+ },
+ "Content\t3288851940": {
+  "en": "Peppermint Pickaxe",
+  "proposition_evolved": null
+ },
+ "Content\t3936892536": {
+  "en": "Peppermint Shield",
+  "proposition_evolved": null
+ },
+ "Content\t3233387817": {
+  "en": "Poisons affected targets, dealing {DamagePerSecond} poison damage per second and reduces healing received by {HealingReceivedPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3967154150": {
+  "en": "Potion of Unlearning: Elemental Dragons",
+  "proposition_evolved": null
+ },
+ "Content\t3360489300": {
+  "en": "Red-Nosed Umbra Chibi",
+  "proposition_evolved": null
+ },
+ "Content\t2463506490": {
+  "en": "Releases a thick mist that obscures vision within {Radius} meters for {Duration} seconds. Eligible targets inside are harder to detect by {DetectionRangePercent}%.",
+  "proposition_evolved": null
+ },
+ "Content\t339652166": {
+  "en": "Renews supplies before decay takes hold, restoring {SpoilRestorePercent}% of the original spoil timer on up to {AffectedStacks} eligible carried stacks.",
+  "proposition_evolved": null
+ },
+ "Content\t3806714152": {
+  "en": "Saps the body's energy, draining {StaminaPercentPerSecond}% of maximum Stamina per second for {Duration} seconds. Attempting Stamina-consuming actions while exhausted causes {ExhaustedActionDamage} damage, at most once every {ExhaustedActionInterval} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2949461561": {
+  "en": "Sends a rush of energy through the body, increasing ground movement speed by {MoveSpeedPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2913004006": {
+  "en": "Sends electricity coursing through affected targets, dealing {DamagePerSecond} electrical damage per second for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3508699909": {
+  "en": "SnowOwl Light",
+  "proposition_evolved": null
+ },
+ "Content\t3398817960": {
+  "en": "Stirs a creature's appetite, multiplying Food depletion by {FoodConsumptionMultiplier} for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2862322984": {
+  "en": "Strengthens the body with alchemical energy, increasing maximum Health by {MaxHealthPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3178878358": {
+  "en": "Sustains your breath beneath the waves, preventing Oxygen depletion and improving underwater visibility by {UnderwaterVisibilityPercent}% for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t88331129": {
+  "en": "Takes away your human form, transforming you into an Ovis for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2945087072": {
+  "en": "This flag is proof that you have defeated Drathorak.",
+  "proposition_evolved": null
+ },
+ "Content\t775708595": {
+  "en": "Turns your footsteps into a trail of fire for {Duration} seconds. Burning patches last {PatchLifetime} seconds and deal {PatchDamagePerSecond} damage per second to enemies.",
+  "proposition_evolved": null
+ },
+ "Content\t482581959": {
+  "en": "Turns your training towards brute strength, reallocating {StatPointsPercent}% of invested stat points into Melee Damage for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2532407161": {
+  "en": "Turns your training towards carrying strength, reallocating {StatPointsPercent}% of invested stat points into Weight for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t3546835257": {
+  "en": "Turns your training towards craftsmanship, reallocating {StatPointsPercent}% of invested stat points into Crafting Skill for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t1325001620": {
+  "en": "Turns your training towards endurance, reallocating {StatPointsPercent}% of invested stat points into Health for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t2157348560": {
+  "en": "Washes an allied creature's body with color, changing {ColorRegionCount} colour regions for {Duration} seconds.",
+  "proposition_evolved": null
+ },
+ "Content\t1182707409": {
+  "en": "Washes away harmful effects and protects against their return for {Duration} seconds. Affects eligible targets within {Radius} meters of the splash.",
+  "proposition_evolved": null
+ },
+ "Content\t1236675805": {
+  "en": "Winter Wonderland",
+  "proposition_evolved": null
+ },
+ "Content\t3059685117": {
+  "en": "You can use this to skin the appearance of Ghillie gloves. Provides a festive look!  ",
+  "proposition_evolved": null
+ },
+ "Content\t4226141746": {
+  "en": "You can use this to skin the appearance of a Sword into a sword baked from gingerbread, with a frosted blade and a candy-studded hilt.",
+  "proposition_evolved": null
+ },
+ "Content\t2297211740": {
+  "en": "You can use this to skin the appearance of a metal or stone hatchet into a peppermint hatchet. ",
+  "proposition_evolved": null
+ },
+ "Content\t1150286150": {
+  "en": "You can use this to skin the appearance of a metal or stone pickaxe into a peppermint pickaxe. ",
+  "proposition_evolved": null
+ },
+ "Content\t2465342863": {
+  "en": "You make a cookie",
+  "proposition_evolved": null
+ },
+ "Content\t3448029361": {
+  "en": "You're outside the active arena area!",
+  "proposition_evolved": null
+ },
+ "Globals\t783557002": {
+  "en": "Destination unavailable: it is blocked, outside the map or near a base.",
+  "proposition_evolved": null
+ },
+ "Globals\t3730717899": {
+  "en": "Elemental Dragon Skills",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t666804210": {
+  "en": " does not want to be tamed right now!",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t4173103938": {
+  "en": " to tame this creature.",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t2198477768": {
+  "en": "ARK: Galaxy Wars or Tides of Fortune",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1081333569": {
+  "en": "BlueprintEquipped_ShotgunGBSkin",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t600739435": {
+  "en": "DragonNest: Force Deactivate Uncompleted Abandonded Mission",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t3043294448": {
+  "en": "Dragontopia_Credits.ogg",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t845927107": {
+  "en": "Dragontopia_WP",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1635533219": {
+  "en": "Drathorak teleport is unavailable on this map.",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t2798593127": {
+  "en": "GoldIsland: Force Deactivating Uncompleted Abandoned Mission.",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1060086345": {
+  "en": "OverrideAnimMontage_LongneckGBSkin",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1209436600": {
+  "en": "OverrideAnimMontage_ShotgunGBSkin",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1662617447": {
+  "en": "OverrideFPVAnimMontage_LongneckGBSkin",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1785982586": {
+  "en": "OverrideFPVAnimMontage_ShotgunGBSkin",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t293265457": {
+  "en": "You are near a Watchtower.",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t3956401172": {
+  "en": "You are outside of the active arena area!",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t307255864": {
+  "en": "You are too far from any island. Save yourself before time runs out!",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t243296033": {
+  "en": "You must crouch or lay down to tame ",
+  "proposition_evolved": null
+ },
+ "GraphLiteral\t1846466603": {
+  "en": "You must own ",
+  "proposition_evolved": null
+ }
+}
