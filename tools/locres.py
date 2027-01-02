@@ -20,6 +20,13 @@ import sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import cityhash
 
+# Sources dont le hash enregistre dans le locres du jeu est perime : le code
+# du jeu affiche aujourd'hui un autre texte source que celui collecte, donc le
+# moteur juge la traduction perimee et retombe sur l'anglais. On reecrit le
+# hash de la source pour ces seules cles. Format : {"ns\tcle": "source reelle"}.
+SOURCES_CORRIGEES = os.path.join(os.path.dirname(os.path.dirname(
+    os.path.abspath(__file__))), "data/sources_corrigees.json")
+
 MAGIC = bytes([0x0E, 0x14, 0x74, 0x75, 0x67, 0x4A, 0x03, 0xFC,
                0x4A, 0x15, 0x90, 0x9D, 0xC3, 0x37, 0x7F, 0x1B])
 
@@ -236,6 +243,9 @@ def build(src_path, edits_json, out_path, en_path=None, nouvelles_json=None):
             new_strings.append(s)
         return string_index[s]
 
+    sources = {}
+    if os.path.exists(SOURCES_CORRIGEES):
+        sources = json.load(open(SOURCES_CORRIGEES, encoding="utf-8"))
     out_ns = []
     n_edit = 0
     for ns_hash, ns, keys in namespaces:
@@ -243,6 +253,8 @@ def build(src_path, edits_json, out_path, en_path=None, nouvelles_json=None):
         for key_hash, key, src_hash, idx in keys:
             val = strings[idx][0]
             ek = f"{ns}\t{key}"
+            if ek in sources:
+                src_hash = cityhash.hash_source(sources[ek])
             if ek in edits and edits[ek] != val:
                 val = edits[ek]
                 n_edit += 1

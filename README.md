@@ -335,6 +335,11 @@ Chouette des neiges) : l'absence du nom de dossier ne prouve rien à elle seule.
   accents (bug moteur `ToUpper` ASCII, présent dans les 14 langues) : les
   libellés concernés (stats, noms d'objets accentués) sont pré-capitalisés
   dans les données
+- Certains libellés posés dans le code du jeu ont changé depuis leur collecte
+  (« Weight » au lieu de « Weight: ») : le hash de source du locres ne
+  correspond plus, le moteur juge la traduction périmée et affiche l'anglais.
+  `data/sources_corrigees.json` donne la source réelle de ces clés, et le
+  build réécrit leur hash (issue #88)
 
 ## Crédits et avertissement
 
